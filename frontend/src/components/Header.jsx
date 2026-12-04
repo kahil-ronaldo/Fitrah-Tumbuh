@@ -1,11 +1,11 @@
 import { useState } from 'react'
 
 const mobileItems = [
-  ['beranda', '', 'Home'],
+  ['beranda', '', 'Beranda'],
   ['produk', '', 'Produk'],
   ['kelas', '', 'Kelas'],
-  ['talent-mapping', '', 'Talent'],
-  ['services', '', 'Services']
+  ['talent-mapping', '', 'Potensi'],
+  ['services', '', 'Layanan']
 ]
 
 export default function Header({ page, navigate, menuOpen, setMenuOpen }) {
@@ -123,11 +123,11 @@ export default function Header({ page, navigate, menuOpen, setMenuOpen }) {
           </button>
           
           <nav className={`nav-links ${isOpen ? 'open' : ''}`} aria-label="Navigasi utama">
-            <a className={page === 'beranda' ? 'active' : ''} href="#beranda" onClick={(e) => go(e, 'beranda')}>Home</a>
+            <a className={page === 'beranda' ? 'active' : ''} href="#beranda" onClick={(e) => go(e, 'beranda')}>Beranda</a>
             
             {/* Explore Dropdown */}
             <div className="nav-dropdown-container">
-              <span className="dropdown-label">Explore ▾</span>
+              <span className="dropdown-label">Jelajahi ▾</span>
               <div className="dropdown-content">
                 <a href="#tentang-kami" onClick={(e) => go(e, 'tentang-kami')}>Tentang Kami</a>
                 <a href="#program" onClick={(e) => go(e, 'program')}>Program</a>
@@ -139,9 +139,9 @@ export default function Header({ page, navigate, menuOpen, setMenuOpen }) {
 
             <a className={page === 'produk' ? 'active' : ''} href="#produk" onClick={(e) => go(e, 'produk')}>Produk</a>
             <a className={page === 'kelas' ? 'active' : ''} href="#kelas" onClick={(e) => go(e, 'kelas')}>Kelas</a>
-            <a className={page === 'services' ? 'active' : ''} href="#services" onClick={(e) => go(e, 'services')}>Services</a>
-            <a className={page === 'portofolio' ? 'active' : ''} href="#portofolio" onClick={(e) => go(e, 'portofolio')}>Portfolio</a>
-            <a className={page === 'free' ? 'active' : ''} href="#free" onClick={(e) => go(e, 'free')}>Free Resource</a>
+            <a className={page === 'services' ? 'active' : ''} href="#services" onClick={(e) => go(e, 'services')}>Layanan</a>
+            <a className={page === 'portofolio' ? 'active' : ''} href="#portofolio" onClick={(e) => go(e, 'portofolio')}>Portofolio</a>
+            <a className={page === 'free' ? 'active' : ''} href="#free" onClick={(e) => go(e, 'free')}>Sumber Belajar</a>
             
             <a 
               className="button button-small mobile-only-cta" 

@@ -29,11 +29,11 @@ export default function Hero({ navigate }) {
             <span className="highlight-sesama">Bergerak untuk Sesama.</span>
           </h1>
           <p className="hero-text">
-            Platform pendidikan dan pengembangan potensi untuk keluarga, pemuda, pekerja, dan komunitas.
+            Ruang belajar dan pengembangan potensi bagi keluarga, pemuda, pekerja, dan komunitas untuk tumbuh, berkarya, serta memberikan manfaat bagi lingkungan sekitar.
           </p>
           <div className="hero-buttons">
             <a href="#program" className="button" onClick={(e) => { e.preventDefault(); navigate('program'); }}>
-              Explore Program <span>→</span>
+              Lihat Program <span>→</span>
             </a>
             <a href="#services" className="text-button" onClick={(e) => { e.preventDefault(); navigate('services'); }}>
               Konsultasi <b>→</b>
