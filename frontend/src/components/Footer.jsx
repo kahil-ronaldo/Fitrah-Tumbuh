@@ -143,13 +143,13 @@ export default function Footer({ navigate }) {
         </div>
 
         <div className="footer-col">
-          <h3>Explore</h3>
+          <h3>Jelajahi</h3>
           <div className="footer-links">
-            <a href="#beranda" onClick={(e) => go(e, 'beranda')}>Home</a>
+            <a href="#beranda" onClick={(e) => go(e, 'beranda')}>Beranda</a>
             <a href="#tentang-kami" onClick={(e) => go(e, 'tentang-kami')}>Tentang Kami</a>
             <a href="#program" onClick={(e) => go(e, 'program')}>Program</a>
             <a href="#kolaborasi" onClick={(e) => go(e, 'kolaborasi')}>Kolaborasi</a>
-            <a href="#portofolio" onClick={(e) => go(e, 'portofolio')}>Portfolio</a>
+            <a href="#portofolio" onClick={(e) => go(e, 'portofolio')}>Portofolio</a>
           </div>
         </div>
 
@@ -159,8 +159,8 @@ export default function Footer({ navigate }) {
             <a href="#produk" onClick={(e) => go(e, 'produk')}>Produk Digital</a>
             <a href="#kelas" onClick={(e) => go(e, 'kelas')}>Kelas &amp; Webinar</a>
             <a href="#services" onClick={(e) => go(e, 'services')}>Jasa Konsultasi</a>
-            <a href="#talent-mapping" onClick={(e) => go(e, 'talent-mapping')}>Talent Mapping</a>
-            <a href="#free" onClick={(e) => go(e, 'free')}>Resource Gratis</a>
+            <a href="#talent-mapping" onClick={(e) => go(e, 'talent-mapping')}>Pemetaan Potensi</a>
+            <a href="#free" onClick={(e) => go(e, 'free')}>Sumber Belajar</a>
           </div>
         </div>
 
@@ -182,7 +182,7 @@ export default function Footer({ navigate }) {
         <span>© 2026 Fitrah Tumbuh. Bertumbuh dalam fitrah, bergerak untuk sesama.</span>
         <a href="#admin" onClick={(e) => go(e, 'admin')} className="admin-link-ft" style={{ display: 'inline-flex', alignItems: 'center', gap: '4px' }}>
           <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" style={{ opacity: 0.7 }}><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-          Admin Panel
+          Panel Admin
         </a>
       </div>
     </footer>

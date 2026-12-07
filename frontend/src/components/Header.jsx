@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 
 const mobileItems = [
   ['beranda', '', 'Beranda'],
@@ -10,13 +10,27 @@ const mobileItems = [
 
 export default function Header({ page, navigate, menuOpen, setMenuOpen }) {
   const [localOpen, setLocalOpen] = useState(false)
-  
+  const [dropdownOpen, setDropdownOpen] = useState(false)
+
+  useEffect(() => {
+    const handleEscape = (event) => {
+      if (event.key === 'Escape') {
+        setDropdownOpen(false)
+        setIsOpen(false)
+      }
+    }
+
+    window.addEventListener('keydown', handleEscape)
+    return () => window.removeEventListener('keydown', handleEscape)
+  }, [])
+
   const isOpen = menuOpen !== undefined ? menuOpen : localOpen
   const setIsOpen = setMenuOpen !== undefined ? setMenuOpen : setLocalOpen
 
   const go = (event, id) => {
     event.preventDefault()
     setIsOpen(false)
+    setDropdownOpen(false)
     navigate(id)
   }
 
@@ -25,110 +39,162 @@ export default function Header({ page, navigate, menuOpen, setMenuOpen }) {
       <style>{`
         .nav-dropdown-container {
           position: relative;
-          display: inline-block;
+          display: inline-flex;
+          align-items: center;
         }
+
         .dropdown-label {
+          appearance: none;
+          border: 0;
+          background: transparent;
           color: var(--color-brand-muted, #6e645e);
+          font: inherit;
+          font-size: 14px;
           font-weight: 700;
           cursor: pointer;
           padding: 10px 14px;
-          font-size: 14px;
-          transition: color 0.2s;
           display: inline-flex;
           align-items: center;
-          gap: 4px;
+          gap: 8px;
+          transition: color .2s ease;
         }
-        .dropdown-label:hover {
+
+        .dropdown-label:hover,
+        .dropdown-label[aria-expanded="true"] {
           color: var(--color-brand-brown, #5c3810);
         }
+
+        .dropdown-chevron {
+          display: inline-block;
+          font-size: 11px;
+          transition: transform .2s ease;
+        }
+
+        .dropdown-label[aria-expanded="true"] .dropdown-chevron {
+          transform: rotate(180deg);
+        }
+
         .dropdown-content {
           display: none;
           position: absolute;
-          top: 100%;
+          top: calc(100% + 8px);
           left: 50%;
           transform: translateX(-50%);
-          background-color: #ffffff;
-          min-width: 170px;
-          box-shadow: 0 10px 30px rgba(92, 56, 16, 0.08);
-          border: 1px solid rgba(92, 56, 16, 0.08);
-          border-radius: 12px;
+          background: #fff;
+          min-width: 205px;
+          padding: 8px;
+          border: 1px solid rgba(92, 56, 16, .1);
+          border-radius: 14px;
+          box-shadow: 0 16px 38px rgba(45, 31, 17, .13);
           z-index: 100;
-          padding: 8px 0;
-          overflow: hidden;
         }
-        .dropdown-content a {
-          color: var(--color-brand-muted, #6e645e) !important;
-          padding: 10px 18px !important;
-          font-size: 13.5px !important;
-          text-decoration: none;
+
+        .dropdown-content.is-open {
           display: block;
-          font-weight: 600 !important;
-          transition: all 0.2s;
-          text-align: left;
         }
-        .dropdown-content a:hover {
-          background-color: rgba(92, 56, 16, 0.04);
+
+        .dropdown-content a {
+          display: block;
+          padding: 11px 13px !important;
+          border-radius: 8px;
+          color: var(--color-brand-muted, #6e645e) !important;
+          font-size: 13.5px !important;
+          font-weight: 600 !important;
+          text-align: left;
+          text-decoration: none;
+          transition: background .2s ease, color .2s ease;
+        }
+
+        .dropdown-content a:hover,
+        .dropdown-content a:focus-visible {
+          background: rgba(194, 146, 57, .12);
           color: var(--color-brand-brown, #5c3810) !important;
         }
-        .nav-dropdown-container:hover .dropdown-content {
-          display: block;
+
+        .dropdown-label:focus-visible,
+        .menu-toggle:focus-visible {
+          outline: 3px solid rgba(194, 146, 57, .55);
+          outline-offset: 3px;
         }
+
+        @media (min-width: 901px) {
+          .nav-dropdown-container:hover .dropdown-content,
+          .nav-dropdown-container:focus-within .dropdown-content {
+            display: block;
+          }
+        }
+
         @media (max-width: 900px) {
           .nav-dropdown-container {
             display: flex;
             flex-direction: column;
+            align-items: stretch;
             width: 100%;
           }
+
           .dropdown-label {
+            justify-content: space-between;
+            width: 100%;
             padding: 12px 20px;
             font-size: 15px;
-            border-bottom: 1px solid rgba(92, 56, 16, 0.04);
+            border-bottom: 1px solid rgba(92, 56, 16, .06);
           }
+
           .dropdown-content {
             position: static;
-            display: block;
-            box-shadow: none;
-            border: none;
-            background: rgba(92, 56, 16, 0.02);
             transform: none;
             width: 100%;
-            padding: 0;
+            min-width: 0;
+            padding: 5px 12px 8px;
+            border: 0;
             border-radius: 0;
+            box-shadow: none;
+            background: rgba(92, 56, 16, .025);
           }
+
           .dropdown-content a {
-            padding: 12px 32px !important;
-            font-size: 14.5px !important;
+            padding: 12px 20px !important;
+            font-size: 14px !important;
           }
         }
       `}</style>
 
       <header className="header">
         <div className="nav-wrap">
-          <a 
-            className="brand brand-image" 
-            href="#beranda" 
-            onClick={(e) => go(e, 'beranda')} 
+          <a
+            className="brand brand-image"
+            href="#beranda"
+            onClick={(e) => go(e, 'beranda')}
             aria-label="Fitrah Tumbuh"
           >
             <img src="/ft.png" alt="Fitrah Tumbuh" />
           </a>
-          
-          <button 
-            className="menu-toggle" 
-            aria-label="Buka menu" 
-            aria-expanded={isOpen} 
+
+          <button
+            className="menu-toggle"
+            aria-label={isOpen ? "Tutup menu" : "Buka menu"}
+            aria-expanded={isOpen}
             onClick={() => setIsOpen(!isOpen)}
           >
             {isOpen ? '✕' : '☰'}
           </button>
-          
+
           <nav className={`nav-links ${isOpen ? 'open' : ''}`} aria-label="Navigasi utama">
             <a className={page === 'beranda' ? 'active' : ''} href="#beranda" onClick={(e) => go(e, 'beranda')}>Beranda</a>
-            
+
             {/* Explore Dropdown */}
             <div className="nav-dropdown-container">
-              <span className="dropdown-label">Jelajahi ▾</span>
-              <div className="dropdown-content">
+              <button
+                type="button"
+                className="dropdown-label"
+                aria-expanded={dropdownOpen}
+                aria-controls="explore-dropdown"
+                onClick={() => setDropdownOpen(!dropdownOpen)}
+              >
+                Jelajahi
+                <span className="dropdown-chevron" aria-hidden="true">▾</span>
+              </button>
+              <div id="explore-dropdown" className={`dropdown-content ${dropdownOpen ? "is-open" : ""}`}>
                 <a href="#tentang-kami" onClick={(e) => go(e, 'tentang-kami')}>Tentang Kami</a>
                 <a href="#program" onClick={(e) => go(e, 'program')}>Program</a>
                 <a href="#kolaborasi" onClick={(e) => go(e, 'kolaborasi')}>Kolaborasi</a>
@@ -142,20 +208,20 @@ export default function Header({ page, navigate, menuOpen, setMenuOpen }) {
             <a className={page === 'services' ? 'active' : ''} href="#services" onClick={(e) => go(e, 'services')}>Layanan</a>
             <a className={page === 'portofolio' ? 'active' : ''} href="#portofolio" onClick={(e) => go(e, 'portofolio')}>Portofolio</a>
             <a className={page === 'free' ? 'active' : ''} href="#free" onClick={(e) => go(e, 'free')}>Sumber Belajar</a>
-            
-            <a 
-              className="button button-small mobile-only-cta" 
-              href="#services" 
+
+            <a
+              className="button button-small mobile-only-cta"
+              href="#services"
               onClick={(e) => { e.preventDefault(); navigate('services'); }}
             >
               Konsultasi ↗
             </a>
           </nav>
-          
+
           <div className="nav-actions">
-            <a 
-              className="button button-small" 
-              href="#services" 
+            <a
+              className="button button-small"
+              href="#services"
               onClick={(e) => { e.preventDefault(); navigate('services'); }}
             >
               Konsultasi <span>↗</span>
@@ -163,17 +229,17 @@ export default function Header({ page, navigate, menuOpen, setMenuOpen }) {
           </div>
         </div>
       </header>
-      
+
       {/* Floating Pill Mobile bottom navigation bar */}
       <nav className="mobile-bottom-nav" aria-label="Navigasi mobile">
         {mobileItems.map((item) => {
           const id = item[0]
           const label = item[2]
           return (
-            <a 
-              key={id} 
-              className={page === id ? 'active' : ''} 
-              href={`#${id}`} 
+            <a
+              key={id}
+              className={page === id ? 'active' : ''}
+              href={`#${id}`}
               onClick={(e) => go(e, id)}
             >
               <i>

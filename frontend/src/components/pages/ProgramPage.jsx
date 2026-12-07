@@ -535,6 +535,186 @@ export default function ProgramPage() {
     left: 2%;
   }
 }
+
+/* UI/UX Improvements */
+.program-page-wrapper {
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 24px 24px 80px;
+  box-sizing: border-box;
+  gap: clamp(56px, 7vw, 88px);
+}
+
+.program-hero {
+  min-height: 440px;
+}
+
+.program-hero-copy h1 {
+  max-width: 650px;
+  font-size: clamp(36px, 4.5vw, 58px);
+}
+
+.program-hero-graphic {
+  max-width: 460px;
+}
+
+.programs-grid-section,
+.stories-section {
+  width: 100%;
+}
+
+.programs-cards-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.program-card {
+  height: 100%;
+  border-radius: 22px;
+  box-shadow: 0 10px 28px rgba(92, 56, 16, 0.07);
+}
+
+.program-card-image {
+  height: 220px;
+}
+
+.program-card-info {
+  padding: 28px 24px 24px;
+}
+
+.program-card-info p {
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+.program-card-info .button {
+  align-self: flex-start;
+  margin-top: auto;
+}
+
+.program-card:focus-within,
+.story-card:focus-within {
+  outline: 3px solid var(--color-brand-yellow, #dca11d);
+  outline-offset: 4px;
+}
+
+.program-callout-banner {
+  padding: clamp(32px, 5vw, 60px);
+}
+
+.story-card {
+  min-height: 150px;
+}
+
+@media (max-width: 900px) {
+  .programs-cards-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .program-hero {
+    min-height: auto;
+    padding-top: 24px;
+  }
+}
+
+@media (max-width: 600px) {
+  .program-page-wrapper {
+    padding: 16px 16px 56px;
+    gap: 56px;
+  }
+
+  .programs-cards-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .program-card-image {
+    height: 210px;
+  }
+
+  .programs-grid-title h2,
+  .stories-section-title h2 {
+    font-size: 27px;
+    line-height: 1.25;
+  }
+
+  .program-callout-banner {
+    padding: 30px 22px;
+    border-radius: 24px;
+  }
+
+  .program-callout-item {
+    gap: 14px;
+  }
+
+  .program-hero-graphic {
+    max-width: 340px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .program-floating-tag {
+    animation: none;
+  }
+
+  .program-card,
+  .program-card-image img,
+  .story-card {
+    transition: none;
+  }
+}
+
+
+/* RESPONSIVE MATERIALS GRID UPDATE */
+.stories-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  width: 100%;
+}
+
+.stories-grid .story-card {
+  flex-direction: column;
+  gap: 18px;
+  height: 100%;
+  padding: 20px;
+  border-radius: 22px;
+  box-shadow: 0 12px 28px rgba(92, 56, 16, 0.06);
+}
+
+.stories-grid .story-image {
+  width: 100%;
+  height: 190px;
+  border-radius: 15px;
+}
+
+.stories-grid .story-info {
+  flex: 1;
+  gap: 12px;
+}
+
+.stories-grid .story-info p {
+  line-height: 1.7;
+}
+
+@media (max-width: 900px) {
+  .stories-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .stories-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .stories-grid .story-image {
+    height: 210px;
+  }
+}
+
       `}</style>
       {/* 1. Hero Section */}
       <section className="program-hero">
@@ -562,7 +742,7 @@ export default function ProgramPage() {
       {/* 2. Programs Cards Grid */}
       <section className="programs-grid-section">
         <div className="programs-grid-title">
-          <p className="eyebrow"><span></span> Layanan Program</p>
+          <p className="eyebrow"><span></span> Pilihan Kegiatan</p>
           <h2>Program Unggulan Fitrah Tumbuh</h2>
         </div>
         <div className="programs-cards-grid">
@@ -611,7 +791,7 @@ export default function ProgramPage() {
       <section className="stories-section">
         <div className="stories-section-title">
           <p className="eyebrow"><span></span> Edukasi & Sumber</p>
-          <h2>Materi Praktis Untuk Tumbuh Bersama</h2>
+          <h2>Materi untuk Belajar dan Bertumbuh</h2>
         </div>
         <div className="stories-grid">
           {materials.map((mat) => (

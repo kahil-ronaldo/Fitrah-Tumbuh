@@ -30,8 +30,8 @@ export default function HomePage({ navigate }) {
           }
           .needs-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 24px;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 22px;
             max-width: 1200px;
             margin: 0 auto;
           }
@@ -39,16 +39,16 @@ export default function HomePage({ navigate }) {
             background: #ffffff;
             border: 1px solid rgba(92, 56, 16, 0.06);
             border-radius: 20px;
-            padding: 36px 24px;
+            padding: 32px 22px;
             box-shadow: 0 10px 30px rgba(92, 56, 16, 0.02);
-            transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
             display: flex;
             flex-direction: column;
             align-items: center;
             text-align: center;
           }
           .need-card:hover {
-            transform: translateY(-5px);
+            transform: translateY(-7px);
             box-shadow: 0 15px 35px rgba(92, 56, 16, 0.08);
             border-color: rgba(92, 56, 16, 0.15);
           }
@@ -76,11 +76,72 @@ export default function HomePage({ navigate }) {
             margin-bottom: 10px;
           }
           .need-card p {
-            font-size: 13.5px;
+            font-size: 14px;
             color: var(--color-brand-dark, #231b18);
-            line-height: 1.6;
+            line-height: 1.7;
             margin-bottom: 24px;
             flex-grow: 1;
+          }
+
+          .need-card .button {
+            min-height: 44px;
+            justify-content: center;
+          }
+
+          @media (max-width: 1024px) {
+            .needs-grid {
+              grid-template-columns: repeat(2, minmax(0, 1fr));
+              max-width: 760px;
+            }
+          }
+
+          @media (max-width: 520px) {
+            .needs-section {
+              padding: 58px 16px;
+            }
+
+            .needs-section h2 {
+              font-size: 25px;
+            }
+
+            .needs-section p.subtitle {
+              font-size: 14px;
+              line-height: 1.7;
+              margin-bottom: 28px;
+            }
+
+            .needs-grid {
+              gap: 14px;
+            }
+
+            .need-card {
+              padding: 24px 14px;
+              border-radius: 16px;
+            }
+
+            .need-icon-svg {
+              width: 58px;
+              height: 58px;
+              margin-bottom: 14px;
+            }
+
+            .need-icon-svg svg {
+              width: 27px;
+              height: 27px;
+            }
+
+            .need-card h3 {
+              font-size: 16px;
+            }
+
+            .need-card p {
+              font-size: 12.5px;
+            }
+
+            .need-card .button {
+              font-size: 12px;
+              padding: 10px 6px;
+            }
           }
         `}</style>
         
@@ -95,7 +156,7 @@ export default function HomePage({ navigate }) {
             <h3>Orangtua</h3>
             <p>Temani anak bertumbuh sesuai potensinya.</p>
             <button onClick={() => navigate('produk')} className="button button-small" style={{ width: '100%' }}>
-              Explore
+              Lihat Selengkapnya
             </button>
           </div>
 
@@ -106,7 +167,7 @@ export default function HomePage({ navigate }) {
             <h3>Pemuda</h3>
             <p>Temukan potensi, bangun skill, mulai berkarya.</p>
             <button onClick={() => navigate('talent-mapping')} className="button button-small" style={{ width: '100%' }}>
-              Explore
+              Lihat Selengkapnya
             </button>
           </div>
 
@@ -117,7 +178,7 @@ export default function HomePage({ navigate }) {
             <h3>Pekerja</h3>
             <p>Temukan arah, kembangkan kapasitas.</p>
             <button onClick={() => navigate('kelas')} className="button button-small" style={{ width: '100%' }}>
-              Explore
+              Lihat Selengkapnya
             </button>
           </div>
 
@@ -128,7 +189,7 @@ export default function HomePage({ navigate }) {
             <h3>Organisasi</h3>
             <p>Bangun program yang berdampak.</p>
             <button onClick={() => navigate('services')} className="button button-small" style={{ width: '100%' }}>
-              Explore
+              Lihat Selengkapnya
             </button>
           </div>
         </div>
@@ -161,7 +222,7 @@ export default function HomePage({ navigate }) {
           .offerings-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 24px;
+            gap: 22px;
             max-width: 1200px;
             margin: 0 auto;
           }
@@ -171,7 +232,7 @@ export default function HomePage({ navigate }) {
             border-radius: 24px;
             padding: 40px 30px;
             text-align: left;
-            transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
             display: flex;
             flex-direction: column;
           }
@@ -211,15 +272,25 @@ export default function HomePage({ navigate }) {
           }
           .offering-link {
             color: var(--color-brand-brown, #5c3810);
+            font-family: inherit;
             font-weight: 700;
             font-size: 14.5px;
             text-decoration: none;
+            background: transparent;
+            border: 0;
+            padding: 0;
             display: inline-flex;
             align-items: center;
             gap: 6px;
-            transition: gap 0.2s;
+            transition: gap 0.2s, color 0.2s;
             cursor: pointer;
             margin-top: auto;
+            width: fit-content;
+          }
+          .offering-link:focus-visible {
+            outline: 2px solid var(--color-brand-yellow, #dca11d);
+            outline-offset: 5px;
+            border-radius: 3px;
           }
           .offering-link:hover {
             gap: 10px;
@@ -232,30 +303,30 @@ export default function HomePage({ navigate }) {
         
         <div className="offerings-grid">
           <div className="offering-card product">
-            <span className="offering-badge">Digital Product</span>
-            <h3>Digital Product</h3>
+            <span className="offering-badge">Produk Digital</span>
+            <h3>Produk Digital</h3>
             <p>Tools yang bisa langsung digunakan (Ebook, Worksheet, Kit Kegiatan).</p>
-            <span onClick={() => navigate('produk')} className="offering-link">
-              Explore Products <span>→</span>
-            </span>
+            <button type="button" onClick={() => navigate('produk')} className="offering-link">
+              Lihat Produk <span>→</span>
+            </button>
           </div>
 
           <div className="offering-card learning">
-            <span className="offering-badge">Digital Learning</span>
-            <h3>Digital Learning</h3>
+            <span className="offering-badge">Pembelajaran Digital</span>
+            <h3>Pembelajaran Digital</h3>
             <p>Kelas dan mentoring praktis penemuan potensi diri, karir, dan pengasuhan anak.</p>
-            <span onClick={() => navigate('kelas')} className="offering-link">
+            <button type="button" onClick={() => navigate('kelas')} className="offering-link">
               Lihat Kelas <span>→</span>
-            </span>
+            </button>
           </div>
 
           <div className="offering-card service">
-            <span className="offering-badge">Project &amp; Consulting</span>
-            <h3>Project &amp; Consulting</h3>
+            <span className="offering-badge">Proyek &amp; Konsultasi</span>
+            <h3>Proyek &amp; Konsultasi</h3>
             <p>Pendampingan dan desain program terstruktur untuk sekolah, komunitas, dan organisasi.</p>
-            <span onClick={() => navigate('services')} className="offering-link">
-              Konsultasikan Project <span>→</span>
-            </span>
+            <button type="button" onClick={() => navigate('services')} className="offering-link">
+              Konsultasikan Proyek <span>→</span>
+            </button>
           </div>
         </div>
       </section>
