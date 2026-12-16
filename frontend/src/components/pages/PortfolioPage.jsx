@@ -5,7 +5,7 @@ import { API_BASE_URL } from '../../utils/config'
 const defaultPortfolioItems = [
   {
     title: 'Literasi Anak Marginal (Calistung Ceria)',
-    image: '/11.jpg',
+    image: '/optimized/11.webp',
     masalah: 'Rendahnya minat baca dan kemampuan dasar membaca, menulis, berhitung (calistung) pada anak-anak prasejahtera di bantaran sungai Kabupaten Sumedang.',
     solusi: 'Penerapan metode belajar sambil bermain peran, penggunaan flashcards interaktif, dan sesi mendongeng kreatif berbasis alam terbuka.',
     target: '45 Anak marginal usia prasekolah dan kelas awal sekolah dasar.',
@@ -15,7 +15,7 @@ const defaultPortfolioItems = [
   },
   {
     title: 'Restorasi Mental Pemuda (Healing Farm)',
-    image: '/13.jpg',
+    image: '/optimized/13.webp',
     masalah: 'Meningkatnya tingkat stres, kecemasan, dan hilangnya orientasi hidup pada pemuda pengangguran akibat disrupsi karir pasca-pandemi.',
     solusi: 'Mengintegrasikan hortikultura (berkebun sayur organik) sebagai sarana terapi psikologis, meditasi alam bebas, dan konseling kelompok sebaya.',
     target: '30 Pemuda usia produktif (18-25 tahun) di wilayah urban-rural.',
@@ -25,7 +25,7 @@ const defaultPortfolioItems = [
   },
   {
     title: 'Ekspedisi Karakter (Hiking Keluarga)',
-    image: '/4.jpg',
+    image: '/optimized/4.webp',
     masalah: 'Renggangnya komunikasi interpersonal di dalam keluarga dan tingginya kecenderungan kecanduan gawai (gadget addiction) pada anak-anak perkotaan.',
     solusi: 'Menyelenggarakan perjalanan lintas alam terstruktur tanpa membawa gawai untuk melatih kekompakan, kerja sama tim, dan kepemimpinan keluarga.',
     target: '20 Keluarga urban dengan anak usia sekolah dasar (7-12 tahun).',
@@ -35,7 +35,7 @@ const defaultPortfolioItems = [
   },
   {
     title: 'Outing Kebun Belajar Terpadu',
-    image: '/12.jpg',
+    image: '/optimized/12.webp',
     masalah: 'Kurangnya pemahaman anak-anak sekolah perkotaan tentang asal usul makanan yang dikonsumsi dan pentingnya pelestarian ekosistem hayati.',
     solusi: 'Kunjungan lapangan interaktif (outing) sehari di kebun belajar terintegrasi pertanian dan peternakan ramah lingkungan.',
     target: '150 Siswa SD IT Tumbuh.',
@@ -45,7 +45,7 @@ const defaultPortfolioItems = [
   },
   {
     title: 'Inkubasi Bisnis Mikro (UMKM Berdaya)',
-    image: '/16.jpg',
+    image: '/optimized/16.webp',
     masalah: 'Kendala pelaku usaha kecil pedesaan dalam menembus pasar ritel modern perkotaan karena buruknya desain kemasan dan keterbatasan pemasaran digital.',
     solusi: 'Lokakarya komparatif desain kemasan, perbaikan kualitas produk, pembekalan branding, dan fasilitasi pendaftaran Google Bisnisku.',
     target: '16 Pengrajin keripik rumahan dan anyaman bambu di pedesaan Sumedang.',
@@ -55,7 +55,7 @@ const defaultPortfolioItems = [
   },
   {
     title: 'Program Magang Karya Pemuda',
-    image: '/14.jpg',
+    image: '/optimized/14.webp',
     masalah: 'Kesenjangan keterampilan manajerial yang dialami lulusan SMK baru dalam menghadapi persaingan dunia kerja profesional.',
     solusi: 'Menyelenggarakan program magang terstruktur berbasis proyek riil sosial (project-based learning) dengan memanage agenda kepemudaan.',
     target: '14 Pemuda lulusan SMK/Diploma pencari kerja pertama.',
@@ -131,7 +131,7 @@ export default function PortfolioPage({ navigate }) {
           // Merge API data titles to default items or append
           const mapped = data.map((item) => {
             const match = getMatch(item.title);
-            let imagePath = item.image || item.image_url || '/Eksplorasi.png';
+            let imagePath = item.image || item.image_url || '/optimized/Eksplorasi.webp';
             if (match) {
               imagePath = match.image;
             }
@@ -588,7 +588,7 @@ export default function PortfolioPage({ navigate }) {
         </div>
         <div className="portfolio-hero-graphic">
           <div className="portfolio-hero-image-wrapper">
-            <img src="/8.JPG" alt="Anak-anak belajar bersama alam" />
+            <img src="/optimized/8.webp" alt="Anak-anak belajar bersama alam" />
           </div>
           <div className="portfolio-hero-badge">Dampak Konkret</div>
         </div>
@@ -597,7 +597,7 @@ export default function PortfolioPage({ navigate }) {
       {/* 2. Intro Stats Grid */}
       <section className="portfolio-stats-section">
         <div className="portfolio-stats-intro">
-          <img src="/2.jpg" alt="Sekolah Alam" />
+          <img src="/optimized/2.webp" alt="Sekolah Alam" />
           <div>
             <h3>Ruang Belajar Mandiri</h3>
             <p>Membantu menemukan fitrah sejati anak di ruang belajar yang membumi.</p>

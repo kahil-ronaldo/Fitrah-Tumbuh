@@ -4,32 +4,32 @@ import { WHATSAPP_ADMIN } from '../../utils/config'
 const programs = [
   {
     title: 'Calistung & Literasi',
-    image: '/calistung.png',
+    image: '/optimized/calistung.webp',
     text: 'Kegiatan belajar membaca, menulis, dan berhitung yang dikemas secara menyenangkan agar anak tumbuh percaya diri.'
   },
   {
     title: 'Belajar Bersama Alam',
-    image: '/Eksplorasi.png',
+    image: '/optimized/Eksplorasi.webp',
     text: 'Pembelajaran yang memanfaatkan lingkungan nyata, mulai dari pertanian, ekosistem, hingga observasi alam sehari-hari.'
   },
   {
     title: 'Healing Farm',
-    image: '/13.jpg',
+    image: '/optimized/13.webp',
     text: 'Ruang pemulihan dan refleksi melalui kegiatan bertani, kebersamaan, dan keterhubungan yang harmonis dengan alam sekitar.'
   },
   {
     title: 'Hiking & Family Camp',
-    image: '/Hiking.png',
+    image: '/optimized/Hiking.webp',
     text: 'Kegiatan luar ruangan untuk memperkuat ikatan keluarga, melatih fisik tangguh, dan membangun kebiasaan sehat bersama.'
   },
   {
     title: 'Magang Pemuda',
-    image: '/Magang.png',
+    image: '/optimized/Magang.webp',
     text: 'Pelatihan berbasis pengalaman kerja nyata untuk menumbuhkan keterampilan profesional, kedisiplinan, dan jiwa mandiri pemuda.'
   },
   {
     title: 'Inkubasi UMKM',
-    image: '/UMKM.png',
+    image: '/optimized/UMKM.webp',
     text: 'Pendampingan usaha bagi pelaku usaha mikro lokal agar bertumbuh dengan strategi pemasaran yang relevan, sehat, dan berkelanjutan.'
   }
 ]
@@ -55,17 +55,17 @@ const highlights = [
 const materials = [
   {
     title: 'Artikel & Refleksi',
-    image: '/17.jpg',
+    image: '/optimized/17.webp',
     text: 'Tema-tema praktis tentang pola asuh, pendidikan karakter, dan cara menumbuhkan potensi secara manusiawi.'
   },
   {
     title: 'E-book & Modul Belajar',
-    image: '/18.jpg',
+    image: '/optimized/18.webp',
     text: 'Bahan ajar terstruktur yang bisa digunakan secara praktis oleh keluarga, pendidik, maupun komunitas belajar.'
   },
   {
     title: 'Video & Workshop Media',
-    image: '/19.jpg',
+    image: '/optimized/19.webp',
     text: 'Dokumentasi praktik, tutorial visual, dan rekaman workshop interaktif agar pesan mudah diserap dan diterapkan.'
   }
 ]
@@ -722,15 +722,15 @@ export default function ProgramPage() {
           <p className="eyebrow"><span></span> Program Kami</p>
           <h1>Ruang belajar yang<br /><em>hidup dan bermakna.</em></h1>
           <p>
-            Kami menghubungkan pembelajaran dengan pengalaman nyata. Dirancang khusus untuk menumbuhkan 
+            Kami menghubungkan pembelajaran dengan pengalaman nyata. Dirancang khusus untuk menumbuhkan
             potensi anak, pemuda, keluarga, hingga kemandirian ekonomi pelaku usaha lokal.
           </p>
         </div>
         <div className="program-hero-graphic">
           <div className="program-hero-image-wrapper">
-            <img 
-              src="/8.JPG" 
-              alt="Program Belajar Bermakna" 
+            <img
+              src="/optimized/8.webp"
+              alt="Program Belajar Bermakna"
             />
           </div>
           <span className="program-floating-tag prog-tag-1">Literasi</span>
@@ -755,10 +755,10 @@ export default function ProgramPage() {
               <div className="program-card-info">
                 <h3>{prog.title}</h3>
                 <p>{prog.text}</p>
-                <a 
+                <a
                   className="button button-small"
                   href={`https://wa.me/${WHATSAPP_ADMIN}?text=Halo%20Fitrah%20Tumbuh%2C%20saya%20tertarik%20untuk%20mendaftar%20atau%20tanya%20lebih%20lanjut%20tentang%20program%20${encodeURIComponent(prog.title)}`}
-                  target="_blank" 
+                  target="_blank"
                   rel="noreferrer"
                 >
                   Tanya Program
@@ -804,10 +804,10 @@ export default function ProgramPage() {
                   <h3>{mat.title}</h3>
                   <p>{mat.text}</p>
                 </div>
-                <a 
-                  className="story-link" 
+                <a
+                  className="story-link"
                   href={`https://wa.me/${WHATSAPP_ADMIN}?text=Halo%20Fitrah%20Tumbuh%2C%20saya%20tertarik%20mendapatkan%20materi%20${encodeURIComponent(mat.title)}`}
-                  target="_blank" 
+                  target="_blank"
                   rel="noreferrer"
                 >
                   Dapatkan Akses ↗

@@ -6,32 +6,32 @@ const defaultPillars = [
   {
     title: 'Literasi Numerasi Menyenangkan',
     text: 'Pendekatan belajar membaca, menulis, dan berhitung yang menyenangkan dan kontekstual.',
-    image: '/calistung.png'
+    image: '/optimized/calistung.webp'
   },
   {
     title: 'Belajar Bersama Alam',
     text: 'Pengalaman belajar langsung di alam yang menumbuhkan rasa ingin tahu dan kreativitas.',
-    image: '/Eksplorasi.png'
+    image: '/optimized/Eksplorasi.webp'
   },
   {
     title: 'Berkebun & Beternak',
     text: 'Program healing farm yang mengajarkan tanggung jawab, kesabaran, dan nilai kehidupan.',
-    image: '/Healing Farm.png'
+    image: '/optimized/Healing Farm.webp'
   },
   {
     title: 'Hiking Pemuda & Keluarga',
     text: 'Ekspedisi alam yang membangun karakter, kepemimpinan, dan ikatan komunitas.',
-    image: '/Hiking.png'
+    image: '/optimized/Hiking.webp'
   },
   {
     title: 'Program Magang',
     text: 'Pengalaman kerja nyata yang membekali pemuda dengan keterampilan profesional.',
-    image: '/Magang.png'
+    image: '/optimized/Magang.webp'
   },
   {
     title: 'Inkubasi UMKM',
     text: 'Pendampingan usaha bagi ibu rumah tangga dan pemuda untuk mandiri secara ekonomi.',
-    image: '/UMKM.png'
+    image: '/optimized/UMKM.webp'
   }
 ]
 
@@ -83,7 +83,7 @@ export default function Ecosystem() {
       label: "Literasi Karakter",
       title: "Anak bertumbuh merdeka & penuh rasa ingin tahu.",
       accent: "var(--color-brand-yellow)",
-      image: "/Literasi Karakter.png",
+      image: "/optimized/Literasi Karakter.webp",
       y: 0,
       tilt: 0,
       scale: 1,
@@ -92,7 +92,7 @@ export default function Ecosystem() {
       label: "Penyelamatan Bumi",
       title: "Menghidupkan tanah & merawat kelestarian alam.",
       accent: "var(--color-brand-green)",
-      image: "/Penyelamatan Bumi.png",
+      image: "/optimized/Penyelamatan Bumi.webp",
       y: 10,
       tilt: -2,
       scale: 0.95,
@@ -101,7 +101,7 @@ export default function Ecosystem() {
       label: "Kedamaian Batin",
       title: "Hijau terapi alam memulihkan ketenangan jiwa.",
       accent: "#c27a29",
-      image: "/Kedamaian Batin.png",
+      image: "/optimized/Kedamaian Batin.webp",
       y: -10,
       tilt: 2,
       scale: 0.98,
@@ -110,7 +110,7 @@ export default function Ecosystem() {
       label: "Jiwa Petualang",
       title: "Menempa fisik tangguh & kepemimpinan kokoh.",
       accent: "var(--color-brand-green)",
-      image: "/Jiwa Petualang.png",
+      image: "/optimized/Jiwa Petualang.webp",
       y: 5,
       tilt: -1,
       scale: 1,
@@ -119,7 +119,7 @@ export default function Ecosystem() {
       label: "Kemandirian Warga",
       title: "Usaha komunitas menopang ekonomi keluarga.",
       accent: "var(--color-brand-yellow)",
-      image: "/Kemandirian Warga.png",
+      image: "/optimized/Kemandirian Warga.webp",
       y: -5,
       tilt: 1,
       scale: 0.97,
@@ -128,7 +128,7 @@ export default function Ecosystem() {
       label: "Kader Pemuda",
       title: "Magang kerja melahirkan penggerak sosial baru.",
       accent: "var(--color-brand-gold)",
-      image: "/Kader Pemuda.png",
+      image: "/optimized/Kader Pemuda.webp",
       y: 15,
       tilt: -3,
       scale: 0.93,
@@ -137,7 +137,7 @@ export default function Ecosystem() {
       label: "Rantai Kebaikan",
       title: "Hasil wirausaha diputar untuk dana belajar anak.",
       accent: "#c27a29",
-      image: "/Rantai Kebaikan.png",
+      image: "/optimized/Rantai Kebaikan.webp",
       y: -15,
       tilt: 3,
       scale: 0.96,
@@ -146,7 +146,7 @@ export default function Ecosystem() {
       label: "Guyub Komunitas",
       title: "Gotong royong warga membangun desa berdaulat.",
       accent: "var(--color-brand-green)",
-      image: "/Gotong royong warga.png",
+      image: "/optimized/Gotong royong warga.webp",
       y: 0,
       tilt: 0,
       scale: 1,

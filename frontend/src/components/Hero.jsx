@@ -1,19 +1,19 @@
 const photos = [
-  '/1.jpg',
-  '/2.jpg',
-  '/3.jpg',
-  '/4.jpg',
-  '/8.JPG',
-  '/10.JPG',
-  '/11.jpg',
-  '/12.jpg',
-  '/13.jpg',
-  '/14.jpg',
-  '/16.jpg',
-  '/17.jpg',
-  '/18.jpg',
-  '/19.jpg',
-  '/20.jpg'
+  '/optimized/1.webp',
+  '/optimized/2.webp',
+  '/optimized/3.webp',
+  '/optimized/4.webp',
+  '/optimized/8.webp',
+  '/optimized/10.webp',
+  '/optimized/11.webp',
+  '/optimized/12.webp',
+  '/optimized/13.webp',
+  '/optimized/14.webp',
+  '/optimized/16.webp',
+  '/optimized/17.webp',
+  '/optimized/18.webp',
+  '/optimized/19.webp',
+  '/optimized/20.webp'
 ]
 
 export default function Hero({ navigate }) {

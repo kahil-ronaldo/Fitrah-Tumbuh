@@ -445,7 +445,7 @@ export default function CollaborationPage({ navigate }) {
         </div>
         <div className="collab-hero-graphic">
           <div className="collab-hero-image-wrapper">
-            <img src="/8.JPG" alt="Kolaborasi Komunitas" />
+            <img src="/optimized/8.webp" alt="Kolaborasi Komunitas" />
           </div>
           <div className="collab-hero-badge">Pentahelix</div>
         </div>

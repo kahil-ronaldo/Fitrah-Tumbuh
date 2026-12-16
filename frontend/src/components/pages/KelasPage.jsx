@@ -9,7 +9,7 @@ const FALLBACK_CLASSES = [
     title: "Tumbuh Session - Career Alignment",
     description: "Mini class interaktif untuk menemukan keselarasan karir berdasarkan potensi fitrah bakat unik Anda.",
     price: "Rp 120.000",
-    image_url: "/8.JPG",
+    image_url: "/optimized/8.webp",
     type: "digital_learning",
     target_audience: "Pekerja",
     whatsapp_text: "Halo Fitrah Tumbuh, saya ingin mendaftar Kelas Tumbuh Session - Career Alignment.",
@@ -24,7 +24,7 @@ const FALLBACK_CLASSES = [
     title: "Webinar Talent Discovery & Career Direction",
     description: "Webinar eksplorasi potensi diri untuk membidik arah karir masa depan bagi pemuda/mahasiswa.",
     price: "Rp 50.000",
-    image_url: "/10.JPG",
+    image_url: "/optimized/10.webp",
     type: "digital_learning",
     target_audience: "Pemuda",
     whatsapp_text: "Halo Fitrah Tumbuh, saya ingin mendaftar Webinar Talent Discovery.",
@@ -204,7 +204,7 @@ export default function KelasPage() {
               {/* Blurred card content */}
               <div style={{ filter: 'blur(3.5px)', opacity: 0.6, pointerEvents: 'none', transition: 'all 0.3s ease' }}>
                 <div className="catalog-img-box">
-                  <img src={c.image_url || '/8.JPG'} alt={c.title} />
+                  <img src={c.image_url || '/optimized/8.webp'} alt={c.title} />
                   <div className="catalog-badge-row">
                     <span className="catalog-badge type-badge" style={{ backgroundColor: '#fdf6e2', color: '#cba819', display: 'inline-flex', alignItems: 'center', gap: '4px' }}>
                       <svg xmlns="http://www.w3.org/2000/svg" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>

@@ -11,10 +11,10 @@ import FreePage from './pages/FreePage'
 import InsightPage from './pages/InsightPage'
 
 const photos = {
-  about: '/8.JPG',
-  program: '/8.JPG',
-  nature: '/8.JPG',
-  people: '/8.JPG'
+  about: '/optimized/8.webp',
+  program: '/optimized/8.webp',
+  nature: '/optimized/8.webp',
+  people: '/optimized/8.webp'
 }
 
 const staticData = {

@@ -1,7 +1,7 @@
 export default function TalentMappingHero() {
   return (
     <div className="inside-hero">
-      <img className="inside-photo" src="/8.JPG" alt="Peserta berdiskusi" />
+      <img className="inside-photo" src="/optimized/8.webp" alt="Peserta berdiskusi" />
       <div className="inside-photo-overlay" />
       <div className="inside-copy">
         <p className="eyebrow"><span /> Talent Mapping</p>

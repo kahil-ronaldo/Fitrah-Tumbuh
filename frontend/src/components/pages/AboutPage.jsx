@@ -1,8 +1,8 @@
 const items = [
   {
     title: 'Sejarah Schole Fitrah',
-    image: '/10.JPG',
-    text: `Fitrah Tumbuh lahir dari perjalanan panjang Schole Fitrah, sebuah gerakan pendidikan berbasis komunitas yang percaya bahwa setiap anak, keluarga, dan pemuda memiliki fitrah serta potensi untuk tumbuh. 
+    image: '/optimized/10.webp',
+    text: `Fitrah Tumbuh lahir dari perjalanan panjang Schole Fitrah, sebuah gerakan pendidikan berbasis komunitas yang percaya bahwa setiap anak, keluarga, dan pemuda memiliki fitrah serta potensi untuk tumbuh.
 
 Membawa semangat yang sama dengan cakupan yang lebih luas, Fitrah Tumbuh menjadi ruang untuk belajar, bertumbuh, dan bergerak bersama.
 
@@ -10,7 +10,7 @@ Fitrah Tumbuh menghubungkan pendidikan, keluarga, lingkungan, dan pemberdayaan k
   },
   {
     title: 'Visi & Misi',
-    image: '/12.jpg',
+    image: '/optimized/12.webp',
     text: `VISI : Menjadi lembaga pendidikan yang membantu keluarga menumbuhkan fitrah anak secara utuh, berlandaskan nilai ilahiah dan kemanusiaan.
 
 MISI:
@@ -20,8 +20,8 @@ MISI:
   },
   {
     title: 'Wilayah Bandung–Sumedang',
-    image: '/4.jpg',
-    text: `Kami membangun ruang belajar yang dekat dengan alam, keluarga, dan komunitas di wilayah Bandung dan Sumedang. 
+    image: '/optimized/4.webp',
+    text: `Kami membangun ruang belajar yang dekat dengan alam, keluarga, dan komunitas di wilayah Bandung dan Sumedang.
 
 Melalui kolaborasi di wilayah ini, kami menghadirkan program yang memanfaatkan potensi lingkungan lokal untuk menumbuhkan kepedulian sosial dan lingkungan hidup secara nyata.`
   }
@@ -455,15 +455,15 @@ export default function AboutPage() {
           <p className="eyebrow"><span></span> Tentang Kami</p>
           <h1>Dari ruang belajar,<br /><em>untuk kehidupan.</em></h1>
           <p>
-            Fitrah Tumbuh adalah social enterprise yang menumbuhkan manusia melalui pendidikan berbasis potensi, 
+            Fitrah Tumbuh adalah social enterprise yang menumbuhkan manusia melalui pendidikan berbasis potensi,
             kedekatan dengan alam, dan kolaborasi komunitas. Kami percaya pendidikan harus membumi dan bermakna.
           </p>
         </div>
         <div className="about-hero-graphic">
           <div className="about-hero-image-wrapper">
-            <img 
-              src="/11.jpg" 
-              alt="Kegiatan Belajar Fitrah Tumbuh" 
+            <img
+              src="/optimized/11.webp"
+              alt="Kegiatan Belajar Fitrah Tumbuh"
             />
           </div>
           <span className="floating-tag tag-1">Fitrah</span>
@@ -481,8 +481,8 @@ export default function AboutPage() {
         <div className="about-services-grid">
           {items.map((item, index) => (
             <article className="about-service-card" key={item.title}>
-              <div 
-                className="about-service-image" 
+              <div
+                className="about-service-image"
                 style={{
                   background: index === 0 ? 'linear-gradient(135deg, #738a43 0%, #a4b97a 100%)' :
                               index === 1 ? 'linear-gradient(135deg, #dca11d 0%, #fbd578 100%)' :
@@ -509,7 +509,7 @@ export default function AboutPage() {
                 }}>
                   {index === 0 ? 'SEJARAH' : index === 1 ? 'VISI MISI' : 'WILAYAH'}
                 </div>
-                
+
                 <div className="card-accent-dot"></div>
               </div>
               <div className="about-service-info">
